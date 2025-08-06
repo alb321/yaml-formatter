@@ -1,0 +1,29 @@
+name: "YAML Formatter Test"
+version: 1.0.0
+description: "A test YAML file for the formatter"
+
+users:
+  - name: "Alice"
+    age: 30
+    email: "alice@example.com"
+  - name: "Bob"
+    age: 25
+    email: "bob@example.com"
+
+config:
+  debug: true
+  timeout: 5000
+  urls:
+    api: "https://api.example.com"
+    web: "https://example.com"
+
+features:
+  - "syntax highlighting"
+  - "collapsible sections"
+  - "dark mode"
+  - "URL detection"
+
+settings:
+  theme: "auto"
+  font_size: 12
+  line_numbers: false

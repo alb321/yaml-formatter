@@ -1,0 +1,54 @@
+/* Dark theme overrides */
+body {
+  background-color: #0d1117;
+  color: #c9d1d9;
+}
+
+#optionBar {
+  background: rgba(13, 17, 23, 0.95);
+  border-bottom-color: #30363d;
+}
+
+#optionBar button {
+  background: #21262d;
+  border-color: #30363d;
+  color: #c9d1d9;
+}
+
+#optionBar button:hover {
+  background: #30363d;
+}
+
+#optionBar button.selected {
+  background: #1f6feb;
+  border-color: #1f6feb;
+}
+
+.s { color: #7ee787; }
+.n { color: #79c0ff; }
+.k { color: #d2a8ff; }
+.nl { color: #8b949e; }
+.bl { color: #ff7b72; }
+.b { color: #c9d1d9; }
+.q { color: #7ee787; }
+.array-dash { color: #8b949e; }
+
+.blockInner {
+  border-left-color: #30363d;
+}
+
+.exp::before {
+  color: #8b949e;
+}
+
+.ell {
+  color: #8b949e;
+}
+
+.e[data-size]::after {
+  color: #8b949e;
+}
+
+a {
+  color: #58a6ff;
+}
